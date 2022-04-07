@@ -1,6 +1,4 @@
-# Protocole réseau de la communication entre le serveur et java et le client web :
-
-#### Ce fichier décrit le protocole servant pour la communication entre le serveur java qui exécute le code qu'on lui envoie et le client web qui permet à l'utiliser d'entrer son code.
+Ce fichier décrit le protocole servant pour la communication entre le serveur java qui exécute le code qu'on lui envoie et le client web qui permet à l'utiliser d'entrer son code.
 
 ## Démarrage
 
